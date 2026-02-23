@@ -1,0 +1,10 @@
+# IDEs
+.idea/
+.vscode/
+
+# Data
+data/
+
+# System
+.DS_Store
+Thumbs.db
